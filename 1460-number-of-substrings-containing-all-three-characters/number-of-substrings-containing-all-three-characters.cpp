@@ -1,7 +1,7 @@
 class Solution {
 public:
     int numberOfSubstrings(string s) {
-        vector<int>lastseen(3,-1);
+        int lastseen[3] ={-1,-1,-1};
         int count = 0;
         for(int i = 0; i<s.size(); i++){
             lastseen[s[i]-'a']= i;
